@@ -1,0 +1,23 @@
+# Local Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+
+# Personal and generated data
+gesture_dataset.csv
+calibration.json
+drawing*.png
+confusion_matrix.png
+confusion_matrix_v2.png
+!docs/confusion_matrix_v2.png
+
+# Secrets, local settings, and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
